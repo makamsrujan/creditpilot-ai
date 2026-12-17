@@ -1,12 +1,15 @@
 # Submission verification record
 
-**Status: Prepared, not yet externally verified or submitted.**
+**Status: Repository CI passed; model deployment, comparative evaluation and organizer submission remain unverified.**
 
 ## Repository deliverables
 - Project specification, seven benchmark cases, evaluation protocol and scoring utility.
 - Deterministic planning demo linked in README.
 - Experimental adapter demo and model URLs documented in README.
 - Automated evaluation unit tests and GitHub Actions workflow.
+
+## Verified automated check
+GitHub Actions workflow **CreditPilot checks** completed successfully for commit `207fedac683eaa412c68a9c811ac2a4930e4e9ce` (push event). This checks evaluation utility unit tests and benchmark JSONL structure, **not** live inference or model performance.
 
 ## Final checks
 1. Confirm Hugging Face adapter is public and includes model card, license, adapter config and weights.
