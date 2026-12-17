@@ -1,4 +1,4 @@
-[▶ Try the interactive CreditPilot Planning Lab](https://makamsrujan.github.io/creditpilot-ai/) — a deterministic cost comparison demo; the model is separate.
+[▶ Try the interactive CreditPilot Planning Lab](https://makamsrujan.github.io/creditpilot-ai/) — a deterministic cost comparison demo. [Try the experimental Adaption-trained AI demo](https://huggingface.co/spaces/Maestro948/creditpilot-ai-lab) (hosted separately on free ZeroGPU).
 
 # CreditPilot AI
 
@@ -18,7 +18,7 @@ These are design goals, not verified guarantees. The model is advisory and does 
 
 ## What is available
 
-This repository contains the project specification, a 10-example training candidate and a draft CreditBench. The released LoRA adapter and tokenizer are hosted on Hugging Face and Kaggle, not in this repository. The adapter was trained on Adaption AutoScientist using a 1,000-row augmented dataset. Its configuration names `togethercomputer/gpt-oss-20b-bf16` as the separate base model; availability and compatibility have not been verified. The adapter is Apache 2.0.
+This repository contains the project specification, a 10-example training candidate and a draft CreditBench. The released LoRA adapter and tokenizer are hosted on Hugging Face and Kaggle, not in this repository. The adapter was trained on Adaption AutoScientist using a 1,000-row augmented dataset. Its configuration names `togethercomputer/gpt-oss-20b-bf16` as the separate base model; the exact original base is unavailable at that path. The experimental demo loads the adapter on the quantized `openai/gpt-oss-20b` base; one budget arithmetic smoke test succeeded, but equivalence to the original base and model reliability are not established. The adapter is Apache 2.0.
 
 ## Evaluation and limitations
 
