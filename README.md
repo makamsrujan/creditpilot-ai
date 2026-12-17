@@ -1,3 +1,5 @@
+[▶ Try the interactive CreditPilot Planning Lab](https://makamsrujan.github.io/creditpilot-ai/) — a deterministic cost comparison demo; the model is separate.
+
 # CreditPilot AI
 
 **Plan smarter. Preserve the requirements. Make the cost visible.**
