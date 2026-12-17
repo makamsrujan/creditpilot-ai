@@ -1,0 +1,25 @@
+name: CreditPilot checks
+on:
+  push:
+  pull_request:
+jobs:
+  evaluation-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Run evaluation unit tests
+        run: python -m unittest discover -s . -p 'test_creditbench.py' -v
+      - name: Validate benchmark JSONL
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          rows = [json.loads(x) for x in Path('creditbench_cases.jsonl').read_text().splitlines() if x.strip()]
+          assert len(rows) == 7
+          assert len({x['id'] for x in rows}) == len(rows)
+          assert all(x.get('prompt') and x.get('expected') for x in rows)
+          print('Validated', len(rows), 'benchmark cases')
+          PY
