@@ -25,3 +25,7 @@ This repository contains the project specification, a 10-example training candid
 Adaption displays a dataset-derived win-rate chart of 70% adapted versus 30% base. Its prompts, sample size and judging have not been independently verified. CreditBench has not been run. The training data contains synthetic and unrelated examples, and inspected rows include errors. The full dataset is not audited. Verify all costs, requirements and outputs independently.
 
 The candidate data has not been used for the public adapter. Full reproduction also needs the exact original training data, split, software versions, evaluation prompts and random seeds, which are not all verified.
+
+## Submission and reproducibility
+
+See [submission brief](SUBMISSION.md) and [evaluation protocol](EVALUATION_PROTOCOL.md). The [CreditBench runner](evaluate_creditbench.py) performs conservative heuristic screening on saved base/adapted model outputs; it does not run inference or establish a model win rate. Independent results are still pending.
